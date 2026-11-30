@@ -336,7 +336,7 @@ export default function Home() {
           </p>
 
           <h2 className="mt-4 font-serif text-4xl italic md:text-6xl">
-            Let's work together!
+            let's work together!
           </h2>
         </section>
 

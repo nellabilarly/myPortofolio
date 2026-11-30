@@ -165,6 +165,7 @@ const portfolioCategories: PortfolioCategory[] = [
       { src: "/sertifikat/Ai.png", title: "Artificial Intelligence", type: "image" },
       { src: "/sertifikat/nodejs.png", title: "Node.js Intermediate", type: "image" },
       { src: "/sertifikat/problem.png", title: "Problem Solving Basic", type: "image" },
+      { src: "/sertifikat/serkom.jpg", title: "Sertifikat Kompetensi", type: "image" },
     ],
   },
   {
@@ -328,7 +329,7 @@ export default function ProjectsSection() {
             </span>
           </div>
 
-          <div className="grid gap-7 md:grid-cols-2">
+          <div className="grid gap-7 md:grid-cols-2 ">
             {artworks
               .filter((item) => item.category === "Development Project")
               .map((artwork, index) => (
@@ -366,7 +367,7 @@ export default function ProjectsSection() {
                     </span>
                   </button>
 
-                  <div className="flex items-start justify-between gap-4 pt-5">
+                  <div className="flex items-start justify-between gap-4 pt-5 ">
                     <div>
                       <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-[#DF7861]">
                         Project 0{index + 1}
