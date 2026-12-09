@@ -98,7 +98,7 @@ const artworks: Artwork[] = [
     category: "Graphic Design",
   },
   {
-    src: "/8.png",
+    src: "/gemgem.png",
     alt: "Gemini Norawit",
     title: "Gemini - Who's That Man?",
     description:
@@ -114,7 +114,7 @@ const artworks: Artwork[] = [
     category: "Graphic Design",
   },
   {
-    src: "/dg.png",
+    src: "/6.png",
     alt: "Fourth Born to Shine",
     title: "Fourth Nattawat - Born to Shine",
     description:
